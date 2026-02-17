@@ -1,0 +1,151 @@
+/* ======================================= */
+/* Home.css - WAJBA Landing Page Styling   */
+/* ======================================= */
+
+/* 1. الإعدادات الأساسية والحاوية */
+.home-container {
+    /* الخط الافتراضي (يمكنك تغييره لخط عربي أجمل إذا كان لديك) */
+    font-family: 'Arial', 'Tahoma', sans-serif;
+    direction: rtl; /* اتجاه النص من اليمين لليسار */
+    text-align: right;
+    color: #333;
+    padding: 75px;
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f8f4 0%, #e8f5e8 100%);
+    width: 100%; /* تأكد من أنه يملأ المساحة المتاحة له */
+    max-width: 100%;
+    
+}
+
+/* --------------------------------------- */
+/* 2. قسم Hero (العنوان والنداء للعمل)    */
+/* --------------------------------------- */
+.hero-section {
+    background: linear-gradient(135deg, #2e7d32 0%, #4caf50 100%);
+    color: white;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero-title {
+    font-size: 4rem; /* كبير جداً لجذب الانتباه */
+    margin-bottom: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.hero-subtitle {
+    font-size: 1.6rem;
+    margin-bottom: 40px;
+    max-width: 700px;
+    opacity: 0.95;
+    line-height: 1.8;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #FF9800; /* برتقالي بارز للزر */
+    color: white;
+    text-decoration: none;
+    padding: 18px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+    border: 2px solid transparent;
+}
+
+.hero-btn:hover {
+    background-color: #E68900;
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* --------------------------------------- */
+/* 3. قسم المميزات (Features)              */
+/* --------------------------------------- */
+.features {
+    padding: 50px 20px;
+    display: grid;
+    /* 3 أعمدة متجاوبة */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #333;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    border-color: #4CAF50; /* إطار أخضر عند التحويم */
+}
+
+/* الأيقونات في البطاقات */
+.feature-card:before {
+    content: attr(data-icon);
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #4CAF50;
+}
+
+/* --------------------------------------- */
+/* 4. التجاوب (Media Queries)              */
+/* --------------------------------------- */
+
+/* للأجهزة اللوحية */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 3.2rem;
+    }
+    .hero-subtitle {
+        font-size: 1.4rem;
+    }
+}
+
+/* للهواتف الذكية */
+@media (max-width: 600px) {
+    .hero-section {
+        padding: 60px 15px;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .hero-btn {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+
+    /* في الشاشات الصغيرة، البطاقات غادي تولي عمود واحد */
+    .features {
+        grid-template-columns: 1fr;
+        padding: 30px 15px;
+    }
+}

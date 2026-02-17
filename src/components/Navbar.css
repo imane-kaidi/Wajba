@@ -1,0 +1,48 @@
+.navbar {
+  display: flex;
+    /* هادي هي الخاصية المهمة اللي غادي تقلب الترتيب */
+    /* غادي تبدل space-between باش العناصر تبدا من اليمين (RTL) */
+    justify-content: space-between; 
+    
+    /* ضف هذه الخاصية */
+    direction: rtl; /* ✅ ضف هذا السطر */
+
+    align-items: center;
+    background: linear-gradient(135deg, #2e7d32 0%, #4caf50 100%);
+    padding: 15px 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    /* كان عندك left: 0; خاصك تبدلها باش تخدم مع RTL */
+    right: 0; /* ✅ ضف right: 0; عوض left: 0; */
+    height: 70px;
+    box-sizing: border-box;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 2px;
+  white-space: nowrap; /* باش ميتقصش الاسم */
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 35px; /* زدت المسافة باش الكلمات متلصقش */
+  white-space: nowrap; /* كيمنع تكسير الكلمات */
+}
+
+.navbar a {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #e8f5e8;
+}

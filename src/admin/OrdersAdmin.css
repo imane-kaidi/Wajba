@@ -1,0 +1,59 @@
+.orders-admin-container {
+  padding: 20px;
+}
+
+.orders-admin-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.order-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.order-card p {
+  margin: 5px 0;
+}
+
+.order-status {
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+}
+
+.status-pending {
+  background: #ff9800;
+}
+
+.status-completed {
+  background: #4caf50;
+}
+
+.status-cancelled {
+  background: #f44336;
+}
+
+.order-button {
+  background: #1976d2;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.order-button.completed {
+  background: #4caf50;
+}
+
+.order-button.cancelled {
+  background: #f44336;
+}

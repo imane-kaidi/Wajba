@@ -1,0 +1,79 @@
+.about-container {
+  padding: 170px;
+  margin-top: 10px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f8f4 0%, #e8f5e8 100%);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.about-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2e4a32;
+  margin-bottom: 20px;
+}
+
+.about-text {
+  width: 80%;
+  max-width: 700px;
+  margin: auto;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.brand {
+  color: #2e7d32;
+  font-weight: 700;
+}
+
+.about-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.about-card {
+  width: 260px;
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  border: 1px solid #ddd;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.about-card h3 {
+  color: #2e7d32;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.about-card p {
+  color: #444;
+  font-size: 15px;
+}
+
+.about-mission {
+  background: white;
+  padding: 30px;
+  width: 90%;
+  max-width: 650px;
+  margin: auto;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  box-shadow: 0 3px 14px rgba(0,0,0,0.06);
+}
+
+.about-mission h3 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.about-mission p {
+  color: #555;
+  line-height: 1.8;
+}

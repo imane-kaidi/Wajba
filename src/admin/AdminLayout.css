@@ -1,0 +1,62 @@
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f8f4 0%, #e8f5e8 100%);
+  font-family: 'Arial', sans-serif;
+}
+
+.admin-sidebar {
+  width: 220px;
+  background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+  color: #fff;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+.admin-sidebar h3 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-sidebar li {
+  margin-bottom: 10px;
+}
+
+.admin-sidebar a {
+  color: #e8f5e8;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.admin-sidebar a:hover {
+  color: #c8e6c9;
+}
+
+.admin-logout-btn {
+  background: #d32f2f;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+.admin-logout-btn:hover {
+  background: #b71c1c;
+}
+
+.admin-main {
+  flex: 1;
+  padding: 20px;
+  background: #fff;
+}

@@ -1,0 +1,135 @@
+.checkout-container {
+  padding: 50px;
+  background: linear-gradient(135deg, #f8f8f4 0%, #e8f5e8 100%);
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+}
+
+.checkout-title {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 800;
+  color: #264b1f;
+  margin-bottom: 35px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.checkout-content {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* يمنع لك واجهة ملخص الطلب */
+.checkout-summary {
+  background: white;
+  padding: 25px;
+  width: 320px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.checkout-summary:hover {
+  transform: translateY(-2px);
+}
+
+.checkout-summary h3 {
+  margin-bottom: 15px;
+  color: #264b1f;
+  border-bottom: 2px solid #2e7d32;
+  padding-bottom: 10px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 16px;
+  padding: 5px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 20px;
+  color: #264b1f;
+  font-weight: bold;
+  background: #e8f5e8;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* 📋 فورم */
+.checkout-form {
+  background: white;
+  width: 380px;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.checkout-form:hover {
+  transform: translateY(-2px);
+}
+
+.checkout-form label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: 600;
+  color: #2e4a32;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 15px;
+  transition: border-color 0.3s;
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus {
+  outline: none;
+  border-color: #2e7d32;
+  box-shadow: 0 0 5px rgba(46, 125, 50, 0.3);
+}
+
+.checkout-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.confirm-btn {
+  background: linear-gradient(135deg, #2e7d32 0%, #4caf50 100%);
+  color: white;
+  padding: 15px 20px;
+  width: 100%;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s;
+  font-weight: bold;
+}
+
+.confirm-btn:hover {
+  background: linear-gradient(135deg, #4caf50 0%, #2e7d32 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.confirm-btn:active {
+  transform: translateY(0);
+}
